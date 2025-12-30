@@ -1,0 +1,257 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  background:linear-gradient(135deg,#05080d,#0b1d2d);
+  color:#fff;
+}
+
+/* ================= NAVBAR ================= */
+.header{
+  position:fixed;
+  width:100%;
+  top:0;
+  z-index:1000;
+  background:rgba(0,0,0,0.4);
+  backdrop-filter:blur(15px);
+}
+
+.nav-container{
+  max-width:1200px;
+  margin:auto;
+  padding:20px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.logo{
+  font-size:22px;
+  font-weight:700;
+}
+
+.nav-links a{
+  margin-left:20px;
+  color:#fff;
+  text-decoration:none;
+  position:relative;
+}
+
+.nav-links a::after{
+  content:'';
+  position:absolute;
+  left:0;
+  bottom:-5px;
+  width:0;
+  height:2px;
+  background:#4facfe;
+  transition:.3s;
+}
+
+.nav-links a:hover::after{
+  width:100%;
+}
+
+/* ================= HERO ================= */
+.hero{
+  min-height:100vh;
+  padding-top:160px;
+  text-align:center;
+}
+
+.hero h1{
+  font-size:60px;
+  line-height:1.2;
+}
+
+.hero span{
+  background:linear-gradient(90deg,#00f2fe,#9b5cff);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+
+.hero p{
+  max-width:700px;
+  margin:25px auto;
+  opacity:.85;
+}
+
+.hero-buttons{
+  margin-top:30px;
+}
+
+.hero-stats{
+  display:flex;
+  justify-content:center;
+  gap:40px;
+  margin-top:50px;
+}
+
+.stat h3{
+  color:#4facfe;
+}
+
+/* ================= BUTTONS ================= */
+.btn{
+  padding:15px 35px;
+  border-radius:30px;
+  text-decoration:none;
+  font-weight:600;
+  margin:10px;
+  display:inline-block;
+}
+
+.primary{
+  background:linear-gradient(90deg,#00f2fe,#4facfe);
+  color:#000;
+}
+
+.outline{
+  border:2px solid #4facfe;
+  color:#4facfe;
+}
+
+.dark{
+  background:#000;
+  color:#fff;
+}
+
+/* ================= FEATURES ================= */
+.features{
+  padding:120px 40px;
+  text-align:center;
+}
+
+.section-desc{
+  opacity:.7;
+  margin-bottom:60px;
+}
+
+.feature-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:30px;
+}
+
+.feature-card{
+  background:rgba(255,255,255,0.08);
+  padding:40px;
+  border-radius:25px;
+  backdrop-filter:blur(12px);
+  transition:.4s;
+}
+
+.feature-card:hover{
+  transform:translateY(-12px);
+  box-shadow:0 25px 80px rgba(79,172,254,.4);
+}
+
+/* ================= SOLUTIONS ================= */
+.solutions{
+  padding:120px 40px;
+  text-align:center;
+}
+
+.solution-list{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:30px;
+}
+
+.solution-box{
+  width:300px;
+  padding:35px;
+  background:rgba(255,255,255,0.1);
+  border-radius:25px;
+}
+
+/* ================= WORKFLOW ================= */
+.workflow{
+  padding:120px 40px;
+  text-align:center;
+}
+
+.workflow-steps{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:30px;
+}
+
+.step{
+  background:rgba(255,255,255,0.08);
+  padding:40px;
+  border-radius:25px;
+}
+
+.step span{
+  font-size:30px;
+  color:#4facfe;
+}
+
+/* ================= PRICING ================= */
+.pricing{
+  padding:120px 40px;
+  text-align:center;
+}
+
+.pricing-cards{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:40px;
+}
+
+.price-card{
+  background:rgba(255,255,255,0.08);
+  padding:45px;
+  border-radius:30px;
+}
+
+.price-card ul{
+  list-style:none;
+  margin:25px 0;
+}
+
+.price-card li{
+  margin:10px 0;
+}
+
+.price-card.premium{
+  background:linear-gradient(135deg,#00f2fe,#4facfe,#9b5cff);
+  color:#000;
+}
+
+/* ================= CTA ================= */
+.cta{
+  padding:120px 20px;
+  text-align:center;
+}
+
+/* ================= FOOTER ================= */
+footer{
+  padding:60px 40px;
+  background:#05080d;
+}
+
+.footer-content{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:40px;
+}
+
+.footer-content a{
+  display:block;
+  color:#aaa;
+  text-decoration:none;
+  margin:8px 0;
+}
+
+copyright{
+  text-align:center;
+  margin-top:40px;
+  opacity:.6;
+}
